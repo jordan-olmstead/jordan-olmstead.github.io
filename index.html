@@ -1,0 +1,63 @@
+<!DOCTYPE html> <!-- index.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jordan Olmstead</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jordan Olmstead works on embedding forecasts in agent workflows to improve business judgment.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<style>
+/* One text color, one link treatment, one column. */
+:root { --bg: #fff; --ink: #1a1a1a; --quiet: #666; --line: #b5b5b5; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141414; --ink: #e6e6e6; --quiet: #9a9a9a; --line: #5c5c5c; color-scheme: dark; }
+}
+:root[data-theme="light"] { --bg: #fff; --ink: #1a1a1a; --quiet: #666; --line: #b5b5b5; color-scheme: light; }
+:root[data-theme="dark"] { --bg: #141414; --ink: #e6e6e6; --quiet: #9a9a9a; --line: #5c5c5c; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 640px; margin: 0 auto; padding: 96px 24px; }
+h1, h2 { font-size: 1em; font-weight: 600; line-height: 1.6; margin: 0; }
+h2 { margin-top: 56px; }
+p { margin: 16px 0 0; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover, a:focus-visible { text-decoration-color: currentColor; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 24px 0 0; padding: 0; list-style: none; }
+.writing { margin: 0; padding: 0; list-style: none; }
+.writing li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; margin-top: 12px; }
+time { color: var(--quiet); }
+@media (max-width: 600px) { main { padding: 48px 20px 64px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Jordan Olmstead</h1>
+
+  <p>Much of the research on AI forecasting concerns catastrophic risks such as pandemics and advanced AI. I'm more interested in embedding forecasts in agent workflows to improve business judgment, including how organizations allocate scarce resources and where they can operate more efficiently.</p>
+
+  <p>At the <a href="https://forecastingresearch.org/about">Forecasting Research Institute</a>, I build infrastructure for benchmarking AI forecasters, test ways to make them more accurate, and contribute to <a href="https://forum.effectivealtruism.org/posts/CPGYL5xcg4xxbcCWf/airo-automating-catastrophic-risk-forecasts">AIRO</a>, which tracks catastrophic risk forecasts from frontier models.</p>
+
+  <p>Earlier, I spent six years at <a href="https://kharon.com">Kharon</a>, building data products that tracked exposure to sanctions and export controls. Customers included US government agencies and global banks. I also ran a startup that helped developer and builder communities spot and support overlooked talent.</p>
+
+  <p>If your organization is working on this, email me at <a href="mailto:jchanolm@gmail.com">jchanolm@gmail.com</a>.</p>
+
+  <ul class="links">
+    <li><a href="https://x.com/jchanolm">X</a></li>
+    <li><a href="https://www.lesswrong.com/users/jordan-olmstead">LessWrong</a></li>
+    <li><a href="https://github.com/jordan-olmstead">GitHub</a></li>
+  </ul>
+
+  <h2>Writing</h2>
+  <!-- Newest first. To add a piece, copy one <li> and change the link, title and year. -->
+  <ul class="writing">
+    <li><a href="https://byquotient.com/research/prediction-market-prices-help-ai-forecasters-resist-disinformation">Prediction market prices help AI forecasters resist disinformation</a> <time datetime="2026-12-09">2026</time></li>
+  </ul>
+</main>
+</body>
+</html>
